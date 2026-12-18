@@ -17,7 +17,6 @@
 
 package com.ritense.valtimoplugins.valtimoocr.client
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.valtimo.contract.annotation.SkipComponentScan
 import com.ritense.valtimoplugins.valtimoocr.client.mistral.MistralDocument
 import com.ritense.valtimoplugins.valtimoocr.client.mistral.MistralFile
@@ -28,6 +27,7 @@ import com.ritense.valtimoplugins.valtimoocr.client.mistral.MistralOCRResponse
 import org.springframework.stereotype.Component
 import org.springframework.web.client.RestClient
 import org.springframework.web.client.body
+import tools.jackson.databind.ObjectMapper
 import java.net.URI
 
 @Component
